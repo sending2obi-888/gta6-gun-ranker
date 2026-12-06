@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>GTA 6 Gun Ranker — Minimal Weapon Sorter &amp; Tier List</title>
+  <meta name="description" content="Minimalist dark armory app to sort, compare, duel, and rank all 175 guns and 208 weapons in Grand Theft Auto VI using GTABase weapon stats." />
+  <meta name="theme-color" content="#0D0D0F" />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand-cluster">
+        <span class="brand-orb" aria-hidden="true" style="padding:0;overflow:hidden;border:none;background:#000;">
+          <img src="./icon-192.png" alt="GTAGR" style="width:100%;height:100%;object-fit:cover;display:block;" />
+        </span>
+        <div class="brand-meta">
+          <span class="brand-caption">GTA VI Database</span>
+          <span id="brand-scope-count" class="brand-highlight">175 Firearms</span>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button id="toggle-scope-btn" class="scope-pill-btn" title="Switch between 175 Guns and All 208 Weapons">
+          <span class="scope-dot"></span>Guns Only
+        </button>
+        <button id="top-sso-btn" class="sso-pill-btn" title="Sign in with Google to sync Favorites &amp; Notes to your Google Drive">
+          Sign in
+        </button>
+      </div>
+    </header>
+
+    <main id="main-view" aria-live="polite"></main>
+  </div>
+
+  <!-- Floating Pill Bottom Navigation (Exact Reference Layout Match) -->
+  <nav class="bottom-dock-wrap" aria-label="Primary navigation">
+    <div class="bottom-dock">
+      <button id="dock-armory" class="dock-btn active" data-dock-tab="armory" title="Armory &amp; Sort" aria-label="Armory and Sort">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1v-9.5z" />
+        </svg>
+      </button>
+      <button id="dock-rankings" class="dock-btn" data-dock-tab="rankings" title="Tier Board &amp; Custom Order" aria-label="Tier Board and Custom Order">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3l8.5 4.8v8.4L12 21l-8.5-4.8V7.8L12 3z" />
+          <path d="M12 12l8.5-4.8M12 12v9M12 12L3.5 7.2" />
+        </svg>
+      </button>
+      <button id="dock-duel" class="dock-btn" data-dock-tab="duel" title="1v1 Head-to-Head Duel" aria-label="1v1 Head-to-Head Duel">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01" />
+        </svg>
+      </button>
+      <button id="dock-summary" class="dock-btn" data-dock-tab="summary" title="Account, Favorites &amp; Summary" aria-label="Account, Favorites and Summary">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M5 20c1.5-3.5 4-5 7-5s5.5 1.5 7 5" />
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Screen 3 Style Weapon Detail Sheet -->
+  <div id="detail-modal" class="detail-backdrop hidden"></div>
+
+  <!-- Google Single Sign-On & Drive Sync Sheet -->
+  <div id="sso-modal" class="detail-backdrop hidden"></div>
+
+  <!-- Minimal Feedback Toast -->
+  <div id="app-toast" class="toast hidden" role="status"></div>
+
+  <script src="./weapons-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

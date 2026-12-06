@@ -1,0 +1,218 @@
+[
+  {
+    "id": "ammu-nation-005",
+    "name": "Barrage Gun Supply",
+    "area": "Southwind",
+    "inventory": "Standard",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-005",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-barrage-gun-supply-ammu-nation-a0adce41-320.webp"
+  },
+  {
+    "id": "ammu-nation-024",
+    "name": "Biff's Gun Supply",
+    "area": "Ambrosia",
+    "inventory": "Standard",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-024",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-biffs-gun-supply-ammu-nation-b8a84319-320.webp"
+  },
+  {
+    "id": "ammu-nation-010",
+    "name": "Big Shots",
+    "area": "Hamlet",
+    "inventory": "Expanded",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-010",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-big-shots-ammu-nation-55dc4df2-320.webp"
+  },
+  {
+    "id": "ammu-nation-018",
+    "name": "Black Eagle",
+    "area": "Balsero",
+    "inventory": "Expanded",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-018",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-black-eagle-ammu-nation-fdea7d64-320.webp"
+  },
+  {
+    "id": "ammu-nation-006",
+    "name": "Chuck's Tackle & Shot",
+    "area": "Key Lento",
+    "inventory": "Limited",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-006",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-chucks-tackle-shot-ammu-nation-ec61824a-320.webp"
+  },
+  {
+    "id": "ammu-nation-023",
+    "name": "Gellhorn Outfitters",
+    "area": "Port Gellhorn",
+    "inventory": "Standard",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-023",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-gellhorn-outfitters-ammu-nation-74d31970-320.webp"
+  },
+  {
+    "id": "ammu-nation-007",
+    "name": "Guns Aplenty!",
+    "area": "Watson Bay",
+    "inventory": "Hunting",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-007",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-guns-aplenty-ammu-nation-9b97892a-320.webp"
+  },
+  {
+    "id": "ammu-nation-011",
+    "name": "Hamlet Traders",
+    "area": "Hamlet",
+    "inventory": "Standard",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-011",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-hamlet-traders-ammu-nation-b29e5ee1-320.webp"
+  },
+  {
+    "id": "ammu-nation-004",
+    "name": "Iron & Oak",
+    "area": "Stockyard",
+    "inventory": "Expanded",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-004",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-iron-oak-ammu-nation-05888348-320.webp"
+  },
+  {
+    "id": "ammu-nation-015",
+    "name": "Jackson Firearms",
+    "area": "Balsero",
+    "inventory": "Standard",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-015",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-jackson-firearms-ammu-nation-4d1a6f9c-320.webp"
+  },
+  {
+    "id": "ammu-nation-014",
+    "name": "Martez Empenos",
+    "area": "Little Cuba",
+    "inventory": "Standard",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-014",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-martez-empenos-ammu-nation-06b18f0c-320.webp"
+  },
+  {
+    "id": "ammu-nation-016",
+    "name": "Pawn & Gun - Crosstown",
+    "area": "Crosstown",
+    "inventory": "Standard",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-016",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-pawn-gun-crosstown-ammu-nation-bbbb5878-320.webp"
+  },
+  {
+    "id": "ammu-nation-002",
+    "name": "Pawn & Gun - Port Gellhorn",
+    "area": "Port Gellhorn",
+    "inventory": "Standard",
+    "desc": "A pawn and gun shop in Port Gellhorn.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-002",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-pawn-gun-ammu-nation-ee2e63e5-320.webp"
+  },
+  {
+    "id": "ammu-nation-001",
+    "name": "Phil's Ammu-Nation",
+    "area": "Southside",
+    "inventory": "Standard",
+    "desc": "Phil's Ammu-Nation gun store in Southside.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-001",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-phils-ammu-nation-ammu-nation-8a6655bf-320.webp"
+  },
+  {
+    "id": "ammu-nation-021",
+    "name": "Prestige Firearms",
+    "area": "Vice Beach",
+    "inventory": "Expanded",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-021",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-prestige-firearms-ammu-nation-cb560496-320.webp"
+  },
+  {
+    "id": "ammu-nation-017",
+    "name": "Quickscope",
+    "area": "Downtown, Vice City",
+    "inventory": "Standard",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-017",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-quickscope-ammu-nation-cbf595bb-320.webp"
+  },
+  {
+    "id": "ammu-nation-008",
+    "name": "Richardson Hunting Supplies",
+    "area": "Big Pine",
+    "inventory": "Standard",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-008",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-richardson-hunting-supplies-ammu-nation-95a596a8-320.webp"
+  },
+  {
+    "id": "ammu-nation-025",
+    "name": "Rusty Willis Jr. Hunting Supplies",
+    "area": "Kalaga Reservoir",
+    "inventory": "Hunting",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-025",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-rusty-willis-jr-hunting-supplies-ammu-nation-ec2f713c-320.webp"
+  },
+  {
+    "id": "ammu-nation-022",
+    "name": "Tactical Outlet Guns",
+    "area": "Belville",
+    "inventory": "Standard",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-022",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-tactical-outlet-guns-ammu-nation-a94149cd-320.webp"
+  },
+  {
+    "id": "ammu-nation-012",
+    "name": "Tequesta Guns & Ammo",
+    "area": "Tequesta",
+    "inventory": "Standard",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-012",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-tequesta-guns-ammo-ammu-nation-f52cf0d3-320.webp"
+  },
+  {
+    "id": "ammu-nation-013",
+    "name": "Vice City Firearms",
+    "area": "Salton, Vice City",
+    "inventory": "Standard",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-013",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-vice-city-firearms-ammu-nation-e006dc3d-320.webp"
+  },
+  {
+    "id": "ammu-nation-003",
+    "name": "Vice City Gun & Pawn",
+    "area": "Rockridge, Vice City",
+    "inventory": "Standard",
+    "desc": "An Ammu-Nation gun shop in Rockridge, Vice City.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-003",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-vice-city-gun-pawn-ammu-nation-ac82ffd7-320.webp"
+  },
+  {
+    "id": "ammu-nation-009",
+    "name": "Woodhatch",
+    "area": "Capri",
+    "inventory": "Expanded",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-009",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-woodhatch-ammu-nation-415455e9-320.webp"
+  },
+  {
+    "id": "ammu-nation-019",
+    "name": "Zenon's Pawn Shop",
+    "area": "La Perle",
+    "inventory": "Standard",
+    "desc": "Ammu-Nation distributor that stocks guns, mods, ammo, and equipment.",
+    "mapUrl": "https://www.gtabase.com/gta-6/map/?feature=ammu-nation#ammu-nation-019",
+    "imageUrl": "https://www.gtabase.com/images/gta-6/maps/submissions/gta-6-zenons-pawn-shop-ammu-nation-303517d6-320.webp"
+  }
+]
